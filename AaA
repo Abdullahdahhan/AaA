@@ -1,0 +1,6 @@
+git init
+git add .
+git commit -m "Initial commit - Combined Mini Football deliverables"
+git branch -M main
+git remote add origin https://github.com/yourname/mini-football.git
+git push -u origin main
